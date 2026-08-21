@@ -1,6 +1,6 @@
-Requirement:
+requirement:
 
-FastAPI
+fastAPI
 uvicorn
 pydantic
 joblib
