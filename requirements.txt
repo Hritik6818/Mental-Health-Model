@@ -1,8 +1,5 @@
-requirement:
-
-fastAPI
+﻿fastapi
 uvicorn
-pydantic
-joblib
 pandas
+joblib
 scikit-learn
