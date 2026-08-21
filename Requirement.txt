@@ -1,0 +1,8 @@
+Requirement:
+
+FastAPI
+uvicorn
+pydantic
+joblib
+pandas
+scikit-learn

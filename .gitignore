@@ -1,0 +1,14 @@
+﻿node_modules/
+dist/
+.vite/
+*.log
+.env
+.env.local
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
