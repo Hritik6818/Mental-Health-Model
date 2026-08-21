@@ -1,5 +1,5 @@
 ﻿fastapi
 uvicorn
-pandas
-joblib
-scikit-learn
+pandas==<paste version here>
+joblib==<paste version here>
+scikit-learn==<paste version here>
