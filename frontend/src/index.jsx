@@ -8,7 +8,7 @@ import "./index.css";
 /* ------------------------------------------------------------------ */
 
 // Base URL of the FastAPI backend (python -m uvicorn main:app --port 2200)
-const API_BASE_URL = "http://127.0.0.1:2200";
+const API_BASE_URL = "https://mental-health-model-sth9.onrender.com";
 
 // The model's mental health score is treated as a 0–10 scale for the
 // gauge fill. Adjust MAX_SCORE if your trained model outputs a
