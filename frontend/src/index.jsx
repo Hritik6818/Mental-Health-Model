@@ -484,7 +484,8 @@ function ResultPanel({ status, score, errorMessage }) {
               <span className="relative inline-flex h-9 w-9 rounded-full border-2 border-amber-400 border-t-transparent animate-spin" />
             </span>
             <p className="font-body text-sm text-sage-100/70">
-              Scoring your responses…
+              Scoring your responses… (first request may take up to a minute if
+              the server was idle)
             </p>
           </div>
         ) : status === "error" ? (
@@ -597,7 +598,7 @@ function App() {
     try {
       const response = await axios.post(`${API_BASE_URL}/predict`, payload, {
         headers: { "Content-Type": "application/json" },
-        timeout: 15000,
+        timeout: 60000,
       });
       setScore(response.data.predicted_mental_health_score);
       setStatus("success");
@@ -612,7 +613,7 @@ function App() {
         );
       } else if (err.request) {
         setErrorMessage(
-          "Can't reach the API. Is the FastAPI server running on port 2200?",
+          "The server is waking up (free hosting sleeps when idle) — this can take up to a minute. Please try again in a moment.",
         );
       } else {
         setErrorMessage("Something went wrong while sending your data.");
